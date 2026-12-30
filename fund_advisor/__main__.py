@@ -1,4 +1,4 @@
-﻿"""python -m fund_advisor 官方入口代理。"""
+"""python -m fund_advisor 官方入口代理。"""
 from __future__ import annotations
 
 import sys

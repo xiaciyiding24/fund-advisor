@@ -6,14 +6,13 @@
 import json
 import os
 import re
-import hashlib
 from datetime import datetime
 from pathlib import Path
 from typing import Optional
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 import sys as _sys; _sys.path.insert(0, str(SCRIPT_DIR.parent))
-from fund_advisor_paths import DATA_DIR, CLIENTS_DIR  # noqa: E402
+from fund_advisor_paths import DATA_DIR
 
 
 class HoldingsImporter:

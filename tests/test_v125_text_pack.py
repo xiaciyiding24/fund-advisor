@@ -202,9 +202,16 @@ def test_clean_py_ships_views_packed():
     pytest.fail('clean.py 里找不到 PACK_TARGETS')
 
 
+REPO_METADATA = {'.git', '.github', '.gitignore', 'LICENSE', 'LICENCE', 'NOTICE'}
+
+
 def test_shipped_package_under_upload_limit():
-    """整包体积是硬门槛：10 MB 上限、200 个文件上限；.gz 一旦回来就是上传被拒的旧病复发"""
-    skip = {'__pycache__', '.pytest_cache'}
+    """整包体积是硬门槛：10 MB 上限、200 个文件上限；.gz 一旦回来就是上传被拒的旧病复发
+
+    仓库根目录的 LICENSE / .gitignore / .git / .github 属于 GitHub 元数据，
+    不随技能包分发，因此不计入交付文件数与扩展名白名单。
+    """
+    skip = {'__pycache__', '.pytest_cache'} | REPO_METADATA
     total = 0
     count = 0
     gz = []
@@ -226,7 +233,7 @@ ALLOWED_EXTENSIONS = {'.py', '.json', '.md', '.toml', '.ini', '.example'}
 def test_shipped_files_use_platform_allowed_extensions():
     """上传通道按扩展名放行：`.gitignore` 这类无扩展名文件直接判"不允许的文件类型"
     （2026-10-29 实测）。新交付物必须先登记扩展名，在这里拦下，别等上传报错。"""
-    skip = {'__pycache__', '.pytest_cache'}
+    skip = {'__pycache__', '.pytest_cache'} | REPO_METADATA
     bad = [str(f.relative_to(ROOT)) for f in ROOT.rglob('*')
            if f.is_file() and not (skip & set(f.parts))
            and f.suffix.lower() not in ALLOWED_EXTENSIONS]

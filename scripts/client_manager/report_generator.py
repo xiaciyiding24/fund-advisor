@@ -4,7 +4,7 @@
 内容：财经资讯精炼汇总 + 所持有产品分析
 """
 import json
-from datetime import datetime, timedelta
+from datetime import datetime
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent

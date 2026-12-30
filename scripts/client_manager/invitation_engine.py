@@ -6,7 +6,6 @@
 
 import json
 import random
-from datetime import datetime
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent

@@ -1,4 +1,4 @@
-﻿"""兼容包：把根目录 fund_advisor_bootstrap 的自检函数重新导出。
+"""兼容包：把根目录 fund_advisor_bootstrap 的自检函数重新导出。
 
 包装层允许测试/调用方 monkeypatch ``fund_advisor.fund_advisor_bootstrap.DATA_DIR``，
 并同步到根模块，避免函数绑定旧全局变量。

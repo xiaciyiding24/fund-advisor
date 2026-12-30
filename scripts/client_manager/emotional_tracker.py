@@ -3,10 +3,9 @@
 跟踪客户的情绪变化，分析亏损/盈利原因，生成调整建议，及时提醒客户调整投资
 """
 import json
-import os
 from datetime import datetime
 from pathlib import Path
-from typing import Optional, List, Dict
+from typing import Optional
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 DATA_DIR = SCRIPT_DIR.parent.parent / "data"

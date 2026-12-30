@@ -3,7 +3,7 @@
 基于财经新闻情感分析和基金量化信号，提示客户是否需要调仓
 """
 from __future__ import annotations
-import json, os, random
+import json
 from datetime import datetime
 from pathlib import Path
 

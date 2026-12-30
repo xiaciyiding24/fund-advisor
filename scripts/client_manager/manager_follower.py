@@ -18,20 +18,17 @@
 from __future__ import annotations
 
 import json
-import re
 import sys
-import time
 import urllib.request
 from datetime import datetime, timedelta
 from pathlib import Path
-from typing import Any, Dict, List, Optional, Tuple
+from typing import Any, Dict, List, Optional
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPT_DIR.parent))
 sys.path.insert(0, str(SCRIPT_DIR.parent.parent / "scripts"))
 
-from fund_advisor_paths import (DATA_DIR, load_holdings, load_holdings_history,  # noqa: E402
-                                load_json_data)
+from fund_advisor_paths import DATA_DIR, load_holdings, load_json_data
 from data_collection import holdings_history as hh  # noqa: E402
 
 COMPLIANCE_DISCLAIMER = (

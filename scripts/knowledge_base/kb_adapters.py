@@ -32,7 +32,7 @@ import json
 import os
 import sqlite3
 import sys
-from typing import Any, Dict, List
+from typing import Dict, List
 
 sys.dont_write_bytecode = True
 

@@ -5,8 +5,8 @@ A股股票量化分析器 v1.0
 适用于沪深A股（T+1交易、涨跌停板、题材炒作等）
 """
 from __future__ import annotations
-import json, math, random, re
-from datetime import datetime, timedelta
+import json, math, re
+from datetime import datetime
 from pathlib import Path
 
 # 路径推断

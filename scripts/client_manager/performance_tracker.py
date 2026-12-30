@@ -7,8 +7,6 @@ import logging
 import os
 import re
 import sys as _sys
-import time
-import random
 from datetime import datetime, date, timedelta
 from collections import defaultdict
 

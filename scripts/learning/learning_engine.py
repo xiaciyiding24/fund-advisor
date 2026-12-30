@@ -19,7 +19,7 @@ import os
 import json
 import shutil
 from pathlib import Path
-from datetime import datetime, timedelta
+from datetime import datetime
 from typing import Dict, List, Optional
 
 _SCRIPTS = Path(__file__).resolve().parents[1]

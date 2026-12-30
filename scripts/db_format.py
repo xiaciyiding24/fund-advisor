@@ -10,7 +10,7 @@
 
 import json
 from pathlib import Path
-from typing import Any, Dict, List, Optional, Sequence
+from typing import Any, Dict, Optional, Sequence
 
 
 def to_columnar(rows: Sequence[Dict[str, Any]], columns: Sequence[str],

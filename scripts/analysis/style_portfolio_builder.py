@@ -11,10 +11,9 @@
 """
 from __future__ import annotations
 import sys
-import json
 from pathlib import Path
 from datetime import datetime
-from typing import Dict, List, Optional
+from typing import Dict, List
 from dataclasses import dataclass, field
 
 _SCRIPTS = Path(__file__).resolve().parents[1]

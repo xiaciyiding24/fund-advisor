@@ -4,10 +4,9 @@
 新增客户量化评估模型和投资心态跟踪
 """
 import json
-import os
 from datetime import datetime
 from pathlib import Path
-from typing import Optional, List, Dict
+from typing import List
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 DATA_DIR = SCRIPT_DIR.parent.parent / "data"

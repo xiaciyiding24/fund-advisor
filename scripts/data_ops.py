@@ -1,4 +1,4 @@
-﻿# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 """fund-advisor 数据运维 CLI (v12.1)。
 
 子命令：

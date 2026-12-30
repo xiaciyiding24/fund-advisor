@@ -12,11 +12,10 @@
 from __future__ import annotations
 import sys
 import json
-import math
 from pathlib import Path
-from datetime import datetime, date
+from datetime import datetime
 from typing import Dict, List, Optional
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 
 _SCRIPTS = Path(__file__).resolve().parents[1]
 if str(_SCRIPTS) not in sys.path:
@@ -24,7 +23,7 @@ if str(_SCRIPTS) not in sys.path:
 sys.path.insert(0, str(_SCRIPTS / "data_collection"))
 
 from multi_source import get_provider  # noqa: E402
-from fund_advisor_paths import DATA_DIR, CLIENTS_DIR  # noqa: E402
+from fund_advisor_paths import CLIENTS_DIR
 
 
 @dataclass

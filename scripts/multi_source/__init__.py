@@ -1,4 +1,4 @@
-﻿"""multi_source 兼容包（v12.1）。
+"""multi_source 兼容包（v12.1）。
 
 历史业务模块使用 ``from multi_source import get_provider``，而源码实际组织在
 ``scripts/`` 包中。本兼容包避免修改所有调用点，同时保持 provider 相对导入可用。

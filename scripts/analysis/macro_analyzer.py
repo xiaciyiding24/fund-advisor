@@ -4,10 +4,9 @@
 分析维度：GDP、CPI、PPI、PMI、货币政策、财政政策、流动性、汇率等
 """
 import json
-import re
 from datetime import datetime, timedelta
 from pathlib import Path
-from typing import Optional, Dict, List, Any
+from typing import Dict, List
 
 # 路径推断
 SCRIPT_DIR = Path(__file__).resolve().parent

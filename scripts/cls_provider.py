@@ -13,7 +13,6 @@ from __future__ import annotations
 import json
 import urllib.request
 from datetime import datetime
-from typing import Dict, List
 from .base import DataSource, SourceResponse
 
 _HEADERS = {

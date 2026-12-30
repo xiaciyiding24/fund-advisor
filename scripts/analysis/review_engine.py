@@ -21,7 +21,7 @@ if str(_SCRIPTS) not in sys.path:
     sys.path.insert(0, str(_SCRIPTS))
 sys.path.insert(0, str(_SCRIPTS / "data_collection"))
 
-from analysis.portfolio_rebalancer import PortfolioRebalancer, _action_dict  # noqa: E402
+from analysis.portfolio_rebalancer import PortfolioRebalancer
 from analysis import perf_metrics as pm  # noqa: E402
 
 

@@ -11,10 +11,10 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
-from typing import Any, Optional
+from typing import Any
 
 # 复用 fund_advisor_paths 的列式解码逻辑，避免重复实现
-import sys, os
+import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 from fund_advisor_paths import (  # noqa: E402
     _data_cache,

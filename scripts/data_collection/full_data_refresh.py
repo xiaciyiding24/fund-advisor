@@ -26,13 +26,11 @@ import re
 import sys
 import time
 import argparse
-import hashlib
 import urllib.request
 import urllib.error
 from datetime import datetime
 from pathlib import Path
 from collections import Counter, defaultdict
-from typing import Optional
 
 # ── 路径设置 ──────────────────────────────────────────────────────────
 SCRIPT_DIR = Path(__file__).resolve().parent

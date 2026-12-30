@@ -9,7 +9,7 @@ import re
 import time
 import urllib.request
 import urllib.parse
-from typing import Dict, List, Any, Optional
+from typing import Dict, List, Optional
 from datetime import datetime
 from pathlib import Path
 

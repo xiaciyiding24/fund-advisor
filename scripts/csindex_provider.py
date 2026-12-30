@@ -7,10 +7,8 @@
 免费、国内直连。best-effort：页面变动时优雅降级。
 """
 from __future__ import annotations
-import json
 import re
 import urllib.request
-from typing import Dict
 from .base import DataSource, SourceResponse
 
 _HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",

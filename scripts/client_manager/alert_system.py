@@ -4,9 +4,8 @@
 独立触发，不合并在报告中
 """
 import json
-from datetime import datetime, date, timedelta
+from datetime import datetime, timedelta
 from pathlib import Path
-import random
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 DATA_DIR = SCRIPT_DIR.parent.parent / "data"

@@ -18,7 +18,7 @@ from __future__ import annotations
 
 import re
 from datetime import datetime
-from typing import Dict, List, Optional
+from typing import Dict, List
 
 from fund_advisor_paths import data_quarter, load_json_from  # noqa: E402
 

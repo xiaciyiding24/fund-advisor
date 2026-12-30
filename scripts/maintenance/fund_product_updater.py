@@ -4,7 +4,6 @@
 从akshare获取全量基金产品信息
 """
 import json
-import time
 from datetime import datetime
 from pathlib import Path
 

@@ -2,7 +2,6 @@
 PPT资产分析报告生成器 v1.0
 生成可视化的基金资产分析报告（.pptx格式）
 """
-import os
 from datetime import datetime
 from pathlib import Path
 

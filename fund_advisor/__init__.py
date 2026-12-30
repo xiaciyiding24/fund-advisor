@@ -1,4 +1,4 @@
-﻿"""fund-advisor 官方 Python 包入口（v12.1）。
+"""fund-advisor 官方 Python 包入口（v12.1）。
 
 保持零依赖：包本身只做路径与版本代理，实际业务模块位于 scripts/。
 """

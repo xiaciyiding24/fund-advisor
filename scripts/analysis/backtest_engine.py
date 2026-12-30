@@ -22,9 +22,9 @@ import math
 import json
 import statistics
 import sys
-from datetime import datetime, date, timedelta
+from datetime import datetime, date
 from pathlib import Path
-from typing import Dict, List, Optional, Any, Tuple, Callable
+from typing import Dict, List, Optional, Any, Tuple
 from dataclasses import dataclass, field
 
 _SCRIPTS = Path(__file__).resolve().parents[1]
@@ -33,7 +33,7 @@ if str(_SCRIPTS) not in sys.path:
 if str(_SCRIPTS / "data_collection") not in sys.path:
     sys.path.insert(0, str(_SCRIPTS / "data_collection"))
 
-from fund_advisor_paths import DATA_DIR, load_json_data  # noqa: E402
+from fund_advisor_paths import load_json_data
 from nav_cache import get_nav_cache, NavCache  # noqa: E402
 from analysis import perf_metrics as pm  # noqa: E402
 

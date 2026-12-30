@@ -5,8 +5,8 @@ A股基金量化分析器 v1.0
 适配中国公募基金市场（T+1交易、季度持仓披露、LOF/ETF/主动管理型）
 """
 from __future__ import annotations
-import json, math, random
-from datetime import datetime, timedelta
+import json, math
+from datetime import datetime
 from pathlib import Path
 
 # 路径推断

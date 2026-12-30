@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
 clean.py — 上传前清理脚本（零依赖）
@@ -49,6 +49,12 @@ DATA_FILE_GLOBS = ["nav_cache.db*", "*.log", "*.tmp", "*.bak",
 # 因为它们是核心分发数据（clean 后需要联网重建耗时较长）
 ROOT_FILE_GLOBS = ["*.log", "*.tmp", "nul", ".last_run.xml", ".pytest_cache",
                    ".gitignore"]  # 无扩展名，上传通道按"不允许的文件类型"拒收（内容已备份在包外）
+
+
+def _is_git_checkout() -> bool:
+    """仓库是 git 工作树时，.gitignore 是 GitHub 元数据，不随技能上传也不该被清理。"""
+    git = ROOT / ".git"
+    return git.is_dir() and (git / "HEAD").is_file()
 
 # v12.5：受 SkillHub 10MB 上传上限约束，且上传通道按扩展名把 .json.gz 判成二进制拒收，
 # 三张大表改存"文本信封"——仍是合法 JSON、纯 ASCII 的 .json 文件，正文是
@@ -126,7 +132,11 @@ def _find_targets() -> list:
                 targets.append(("file", p))
     for g in ROOT_FILE_GLOBS:
         for p in ROOT.glob(g):
-            if p.is_file():
+            if p.is_dir():
+                targets.append(("dir", p))
+            elif p.is_file():
+                if p.name == ".gitignore" and _is_git_checkout():
+                    continue
                 targets.append(("file", p))
     for d in RUNTIME_DIRS:
         if d.is_dir():

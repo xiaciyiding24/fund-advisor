@@ -11,8 +11,7 @@
   python realtime_manager_talk.py <基金经理> [问题]   # 交互模式
   python realtime_manager_talk.py --warmup             # 后台预热缓存
 """
-import json, re, sys, time, urllib.request, os, random
-from pathlib import Path
+import json, re, sys, time, urllib.request, os
 
 # ============ 配置 ============
 # 使用相对于脚本位置的路径，增强跨平台兼容性

@@ -2,9 +2,8 @@
 板块涨跌预测器 v1.0
 基于量化分析、历史案例、新闻情绪、宏观政策预测板块涨跌
 """
-import json
 import random
-from datetime import datetime, timedelta
+from datetime import datetime
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent

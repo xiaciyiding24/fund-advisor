@@ -19,8 +19,7 @@ sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 BASE_DIR = os.path.dirname(os.path.dirname(SCRIPT_DIR))
 import sys as _sys; _sys.path.insert(0, os.path.dirname(SCRIPT_DIR))
-from fund_advisor_paths import (DATA_DIR, load_holdings, is_columnar, _decode_columnar,
-                                load_json_data, write_json_data)  # noqa: E402
+from fund_advisor_paths import load_holdings, is_columnar, _decode_columnar, load_json_data, write_json_data
 
 
 class MonthlyUpdater:

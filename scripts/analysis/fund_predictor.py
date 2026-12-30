@@ -2,9 +2,8 @@
 """基金涨跌预测引擎 v1.0 - 多因子融合+蒙特卡洛模拟。纯本地运行，零依赖。"""
 from __future__ import annotations
 import json, math, random, zlib
-from datetime import datetime, timedelta
+from datetime import datetime
 from pathlib import Path
-from typing import Optional
 SCRIPT_DIR = Path(__file__).resolve().parent
 import sys as _sys
 _sys.path.insert(0, str(SCRIPT_DIR.parent))

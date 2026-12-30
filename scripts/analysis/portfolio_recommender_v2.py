@@ -5,7 +5,6 @@
 """
 import json
 import logging
-import os
 import sys as _sys
 from datetime import datetime
 from pathlib import Path
