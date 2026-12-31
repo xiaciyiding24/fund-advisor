@@ -1,6 +1,6 @@
 # fund-advisor v12.9.1
 
-**GitHub / GitHub**: [Download ZIP / 下载 ZIP](https://github.com/xiaciyiding24/fund-advisor/releases/latest/download/fund-advisor.zip) · [Star this repository / 点 Star](https://github.com/xiaciyiding24/fund-advisor/stargazers) · [All 30 Skills / 全部技能合集](https://github.com/xiaciyiding24/xiaciyiding24)
+**Project links / 项目入口**: [Download ZIP / 下载 ZIP](https://github.com/xiaciyiding24/fund-advisor/releases/latest/download/fund-advisor.zip) · [Star this repository / 点 Star](https://github.com/xiaciyiding24/fund-advisor/stargazers) · [All 30 Skills / 全部技能合集](https://github.com/xiaciyiding24/xiaciyiding24)
 
 > 基金投资智能顾问 — 口语化对话 / 专业投顾建议 / 组合配置与优化 / 季度持仓环比 / 投资目标跟踪 / 量化分析 / 外部 MCP 数据接入 / 自进化学习
 
