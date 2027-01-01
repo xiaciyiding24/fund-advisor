@@ -3,6 +3,9 @@ name: fund-advisor
 version: 12.9.1
 agent_created: true
 display_name: 基金投资智能顾问
+display_name_en: "Fund Advisor"
+description_zh: "面向公募基金研究与组合管理的本地优先 Agent Skill：支持持仓导入与跟踪、基金与经理研究、产品筛选、季度持仓复盘、组合配置与穿透、量化回测、目标跟踪及报告导出。核心基于 Python 标准库，无需 pip 即可运行；MCP Server、LLM、实时数据与知识库同步为可选能力。导入持仓与本地记录默认留在设备上；仅供学习与研究，不构成投资建议。"
+description_en: "A local-first Agent Skill for mutual-fund research and portfolio workflows: import and track holdings, screen funds, research managers, review quarterly holdings, analyze and allocate portfolios, run backtests, track goals and export reports. The core uses only the Python standard library; the MCP server, LLM features, live data and knowledge-base sync are optional. Imported holdings and local records stay on-device unless the user explicitly requests an external sync. For education and research only; not investment advice."
 description: 基金投资全流程本地顾问：纯 Python 标准库离线运行、零配置、客户数据只落本机。能力覆盖持仓导入（截图OCR/Excel/CSV/Word/PDF/URL）与六维跟踪、盈亏归因、止盈止损提醒，产品筛选/业绩排行/多基金对比/单基详情（净值与10周期收益、申购费率、R1-R5风险、同类分位），基金经理档案、以经理口吻对话、跟仓与镜像组合、季度持仓环比复盘，组合配置/权重优化/X光穿透，量化回测（动量·均值回归·风险平价·股债轮动）、多因子暴露与情景模拟、投资目标达成概率、市场脉搏（经理观点情绪），一条链路跑通基金→组合→配置→建议（hub 统一编排），客户心理画像与定制/批量报告、语音交互，知识库双向同步（Obsidian/ima/语雀/思源/flomo/Notion/SQLite/JSON/CSV/Markdown），可选外部 MCP 数据源与实时净值，自带数据质量审计。数据锚定最新披露报告期（当前 2026 三季报，2026-09-30）。当用户问基金持仓、净值、业绩排行、基金推荐、亏损、止盈止损、调仓、组合配置、季度加减仓、经理观点或要投顾报告时使用。
 author: 社区开发者
 license: MIT
